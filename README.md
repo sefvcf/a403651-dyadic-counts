@@ -1,6 +1,8 @@
 # A uniform Fibonacci recurrence for dyadic counts of OEIS A403651
 
-Research note and Lean 4 proof, released by [@sefvcf](https://github.com/sefvcf). Not peer reviewed. No claim of priority.
+**[Read the paper (PDF)](A403651.pdf) · [Typst source](A403651.typ)**
+
+Duowen Pan (潘铎文), *A sharp Fibonacci recurrence for dyadic counts of OEIS A403651*, 26 December 2026. Research note and Lean 4 proof, released by [@sefvcf](https://github.com/sefvcf). Not peer reviewed. No claim of priority.
 
 Let $C(N)$ count terms of [A403651](https://oeis.org/A403651) strictly below $N$. For each integer $c\ge 1$ define $D_c(m)=C(c2^m)-3c2^{m-2}$ for $m\ge 2$.
 
