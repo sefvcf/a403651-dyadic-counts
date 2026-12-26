@@ -1,0 +1,7 @@
+{
+  "title": "A sharp Fibonacci recurrence for dyadic counts of OEIS A403651",
+  "creators": [{"name": "Pan, Duowen"}],
+  "upload_type": "software",
+  "description": "Lean 4.8.0 formalization and accompanying research note by Duowen Pan (潘铎文). The release proves the uniform Fibonacci recurrence for dyadic counts of A403651, the optimal uniform threshold m = 6, and the exact count at multiplier 12. Includes the PDF, Typst source, verification log and optional numerical checks. This is a short extension of Hoang Xuan Thanh's finite-state analysis (doi:10.5281/zenodo.25410610). OpenAI Codex performed the mathematical exploration, proof and manuscript generation, and verification runs. Not peer reviewed.",
+  "keywords": ["Lean 4", "A403651", "Fibonacci recurrence", "formal verification"]
+}
